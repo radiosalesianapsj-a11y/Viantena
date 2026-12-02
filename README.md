@@ -1,34 +1,33 @@
-# ErsatzTV
+# Viantena
 
-ErsatzTV lets you transform your media library into a personalized, live TV experience - complete with EPG, channel scheduling, and seamless streaming to all your devices. Rediscover your content, your way.
+Viantena te ofrece una experiencia de televisión en vivo moderna y sin complicaciones, con una parrilla de canales variada, guía de programación interactiva (EPG) y transmisión fluida en todos tus dispositivos. Disfruta de tus programas favoritos, deportes y entretenimiento cuando quieras y donde estés.
 
-[![contact](https://img.shields.io/badge/contact_us-510b80?style=for-the-badge)](https://ersatztv.org/contact)
-[![features](https://img.shields.io/badge/vote_on_features-darkgreen?style=for-the-badge)](https://features.ersatztv.org/)
-[![community](https://img.shields.io/badge/join_the_community-blue?style=for-the-badge)](https://discuss.ersatztv.org)
+[![contact](https://shields.io)](https://viantena.com)
+[![features](https://shields.io)](https://viantena.com)
+[![community](https://shields.io)](https://viantena.com)
 
-![epg-example](https://ersatztv.org/images/home/epg-example.png)
+![epg-example](https://viantena.com)
 
-## How It Works
+## ¿Cómo funciona?
 
-1. **Install ErsatzTV**: Download and set up the server on your system.
-2. **Add Your Media**: Connect your media libraries and collections.
-3. **Create Channels**: Design and schedule your own live channels.
-4. **Stream Anywhere**: Watch on any device with IPTV and EPG support.
+1. **Crea tu cuenta**: Regístrate en minutos y elige el plan que mejor se adapte a ti.
+2. **Conecta tus dispositivos**: Inicia sesión desde tu Smart TV, teléfono, tablet o navegador web.
+3. **Explora la guía en vivo**: Navega por nuestra programación actualizada con horarios y detalles de cada emisión.
+4. **Disfruta sin límites**: Mira televisión en vivo con calidad HD y estabilidad garantizada.
 
-## Key Features
+## Características principales
 
-- **Custom channels**: Create and schedule your own live TV channels.
-- **IPTV & EPG**: Stream with IPTV and Electronic Program Guide support.
-- **Hardware Transcoding**: High-performance streaming with hardware acceleration (NVENC, QSV, VAAPI, AMF, VideoToolbox)
-- **Media Server Integration**: Connect Plex, Jellyfin, Emby and more.
-- **Music & Subtitles**: Mix music videos and enjoy subtitle support.
-- **Open Source**: Free, open, and community-driven project.
+- **Canales en vivo**: Accede a una amplia selección de canales de entretenimiento, noticias, deportes, infantil y cultura.
+- **Guía de programación (EPG)**: Consulta qué están dando ahora y qué viene después de forma rápida e intuitiva.
+- **Calidad de imagen superior**: Transmisión adaptativa en alta definición (HD/Full HD) para ver sin cortes ni interrupciones.
+- **Multidispositivo**: Compatible con Smart TV, Android, iOS, navegadores web y reproductores IPTV (M3U / XMLTV).
+- **Subtítulos y audio múltiple**: Personaliza tu experiencia con pistas de audio y subtítulos disponibles en canales seleccionados.
+- **Sin instalaciones complejas**: Olvídate de antenas, cables adicionales o técnicos; solo necesitas conexión a internet.
 
-## Documentation
+## Soporte y Documentación
 
-Documentation is available at [ersatztv.org](https://ersatztv.org/docs/).
+La guía de uso, configuración de dispositivos y preguntas frecuentes están disponibles en [://viantena.com](https://://viantena.com).
 
-## License
+## Licencia
 
-This project is inspired by [pseudotv-plex](https://github.com/DEFENDORe/pseudotv) and
-the [dizquetv](https://github.com/vexorian/dizquetv) fork and is released under the [zlib license](LICENSE).
+Este proyecto se distribuye bajo los términos de la licencia [MIT](LICENSE).
